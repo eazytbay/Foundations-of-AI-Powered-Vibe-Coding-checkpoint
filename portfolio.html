@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ezekiel Folarin | Software Engineer & Developer</title>
+    <meta name="description" content="Software Engineer specializing in Python & C development with AI-assisted building expertise. Explore my portfolio of projects and technical work.">
+    <meta name="author" content="Ezekiel Folarin">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ezekiel Folarin | Software Engineer & Developer">
+    <meta property="og:description" content="Software Engineer specializing in Python & C development with AI-assisted building expertise.">
+    <meta property="og:type" content="website">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* Custom animations and styles */
+        @keyframes gradient-shift {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        @keyframes glow-pulse {
+            0%, 100% {
+                opacity: 0.5;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+        
+        .animate-gradient-shift {
+            animation: gradient-shift 8s ease infinite;
+            background-size: 200% 200%;
+        }
+        
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .animate-glow-pulse {
+            animation: glow-pulse 4s ease-in-out infinite;
+        }
+        
+        /* Custom gradient text */
+        .gradient-text {
+            background: linear-gradient(to right, #e8eaed, #e8eaed, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Hero button styles */
+        .hero-btn {
+            background: #38bdf8;
+            color: #0a0e14;
+            font-weight: 600;
+            padding: 1.5rem 2.5rem;
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
+        }
+        
+        .hero-btn:hover {
+            background: rgba(56, 189, 248, 0.9);
+            box-shadow: 0 0 30px rgba(56, 189, 248, 0.5);
+            transform: scale(1.05);
+        }
+        
+        /* Dark theme colors */
+        body {
+            background: #0a0e14;
+            color: #e8eaed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Animated gradient background -->
+        <div class="absolute inset-0 animate-gradient-shift" 
+             style="background: linear-gradient(135deg, #0a0e14, #0f1419, #0d1520);"></div>
+        
+        <!-- Subtle glow effect -->
+        <div class="absolute top-1/4 left-1/2 w-[500px] h-[500px] rounded-full blur-[100px] animate-glow-pulse"
+             style="background: rgba(56, 189, 248, 0.1); transform: translate(-50%, 0);"></div>
+        
+        <!-- Main content -->
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto animate-float">
+            <div class="space-y-8">
+                <!-- Name - Large, bold typography -->
+                <h1 class="text-6xl md:text-8xl font-bold tracking-tight gradient-text">
+                    Ezekiel Folarin
+                </h1>
+                
+                <!-- Subtitle with accent color -->
+                <p class="text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed" 
+                   style="color: #9ca3af;">
+                    <span class="font-semibold" style="color: #38bdf8;">Software Engineer</span> | 
+                    Web & Software Developer | AI-Assisted Builder
+                </p>
+                <!-- Frontend Developer Goal Description -->
+                 <p class="text-lg md:text-xl max-w-3xl mx-auto leading-relaxed mt-4" style="color: #9ca3af;">
+                    As a full-stack developer and software engineer, my goal is to build scalable, high-performance applications with clean, user-focused interfaces on the front end and robust, reliable architecture on the backend. I combine my experience with React, Tailwind CSS, Node.js, Python, and modern development tools to create efficient, intuitive, and production-ready web and software solutions that deliver a seamless experience from end to end.
+                </p>
+
+                
+                <!-- CTA Button -->
+                <div class="pt-8">
+                    <a href="https://github.com/eazytbay/" target="_blank" class="hero-btn text-lg">
+                        View My Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
